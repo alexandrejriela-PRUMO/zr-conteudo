@@ -1,0 +1,63 @@
+{
+  "pilar": "Crimes ambientais",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Crimes ambientais",
+      "titulo": "Crime ambiental: o que o STJ já definiu",
+      "destaque": [
+        "STJ",
+        "definiu"
+      ],
+      "sub": "Quatro entendimentos do Superior Tribunal de Justiça sobre a Lei de Crimes Ambientais (Lei 9.605/1998)."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "Empresa pode ser ré sozinha",
+      "destaque": [
+        "sozinha"
+      ],
+      "texto": "A pessoa jurídica pode ser processada por crime ambiental mesmo que nenhuma pessoa física responda junto. O STJ afastou a exigência de acusar as duas ao mesmo tempo.",
+      "fonte": "Lei 9.605/1998, art. 3º; STJ, RHC 88.264/ES"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Quem dirige pode responder",
+      "destaque": [
+        "dirige"
+      ],
+      "texto": "Diretor, administrador ou gerente que sabe da conduta criminosa e, podendo impedi-la, não age pode responder por omissão. A responsabilidade da empresa não exclui a das pessoas.",
+      "fonte": "Lei 9.605/1998, arts. 2º e 3º, p. único; STJ, RHC 98.798/AM"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Fiscalização federal não basta",
+      "destaque": [
+        "não",
+        "basta"
+      ],
+      "texto": "O crime ambiental vai para a Justiça Federal só quando há interesse direto e específico da União. A fiscalização ter sido feita por órgão federal, como o IBAMA, não é suficiente.",
+      "fonte": "STJ, CC 178.198/SC (3ª Seção, 2021)"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Insignificância tem requisitos",
+      "destaque": [
+        "requisitos"
+      ],
+      "texto": "O STJ admite afastar o crime quando a lesão é mínima, mas exige quatro requisitos juntos: ofensa mínima, nenhuma periculosidade do agente, baixa reprovabilidade e lesão inexpressiva.",
+      "fonte": "STJ, Jurisprudência em Teses n. 218, tese 6"
+    },
+    {
+      "tipo": "assinatura",
+      "titulo": "Conteúdo informativo",
+      "texto": "Cada caso tem particularidades que dependem de análise própria. Acompanhe as próximas publicações."
+    }
+  ],
+  "legenda": "Crime ambiental: o que o STJ já definiu.\n\nEmpresa pode ser ré sozinha. A pessoa jurídica pode ser processada por crime ambiental mesmo sem uma pessoa física acusada junto (Lei 9.605/1998, art. 3º; STJ, RHC 88.264/ES).\n\nQuem dirige pode responder. Diretor, administrador ou gerente que sabe da conduta criminosa e, podendo impedi-la, não age pode responder por omissão (art. 2º; STJ, RHC 98.798/AM).\n\nFiscalização federal não define a competência. O caso só vai para a Justiça Federal quando há interesse direto e específico da União; a atuação do IBAMA, por si só, não basta (STJ, CC 178.198/SC).\n\nInsignificância tem requisitos. O STJ admite afastar o crime em condutas mínimas, desde que presentes, ao mesmo tempo, ofensa mínima, ausência de periculosidade, baixa reprovabilidade e lesão inexpressiva.\n\nConteúdo de caráter informativo.\n\nZubiaurre & Riela Advogados Associados\nAlexandre Juliani Riela · OAB/RS 110.261\nzradvogados.com.br\n\n#direitoambiental #crimesambientais #STJ #lei9605 #direitopenal"
+}
