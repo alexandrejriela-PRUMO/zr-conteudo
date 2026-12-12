@@ -1,0 +1,63 @@
+{
+  "pilar": "Autos de infração e defesa administrativa",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Multa ambiental",
+      "titulo": "Multa ambiental não paga: e depois?",
+      "destaque": [
+        "depois"
+      ],
+      "sub": "Como funciona a cobrança judicial da multa, a chamada execução fiscal (Lei 6.830/1980)."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "A multa vira dívida ativa",
+      "destaque": [
+        "dívida",
+        "ativa"
+      ],
+      "texto": "Encerrado o processo administrativo sem pagamento, a multa é inscrita em dívida ativa. A certidão dessa inscrição, a CDA, é o título da cobrança e se presume correta até prova em contrário.",
+      "fonte": "Lei 4.320/1964, art. 39, § 2º; Lei 6.830/1980, arts. 2º e 3º"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Pagar ou garantir em 5 dias",
+      "destaque": [
+        "5",
+        "dias"
+      ],
+      "texto": "Na execução fiscal, o devedor é citado para pagar em cinco dias ou garantir a dívida com depósito, fiança bancária, seguro-garantia ou bens à penhora.",
+      "fonte": "Lei 6.830/1980, arts. 8º e 9º"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "A defesa exige garantia",
+      "destaque": [
+        "garantia"
+      ],
+      "texto": "Os embargos, principal defesa do devedor, exigem a dívida garantida e têm prazo de 30 dias. Questões que o juiz vê de ofício, sem produzir provas, podem vir antes, pela exceção de pré-executividade.",
+      "fonte": "Lei 6.830/1980, art. 16; Súmula 393 do STJ"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Protesto em cartório",
+      "destaque": [
+        "cartório"
+      ],
+      "texto": "Além da ação judicial, a certidão de dívida ativa pode ser levada a protesto em cartório, o ato formal que comprova a falta de pagamento.",
+      "fonte": "Lei 9.492/1997, art. 1º, parágrafo único"
+    },
+    {
+      "tipo": "assinatura",
+      "titulo": "Conteúdo informativo",
+      "texto": "Cada caso tem particularidades que dependem de análise própria. Acompanhe as próximas publicações."
+    }
+  ],
+  "legenda": "Multa ambiental não paga: e depois?\n\nEncerrado o processo administrativo sem pagamento, a multa é inscrita em dívida ativa (Lei 4.320/1964, art. 39, § 2º). A certidão dessa inscrição, a CDA, é o título da cobrança judicial e se presume correta até prova em contrário (Lei 6.830/1980, art. 3º).\n\nNa execução fiscal, o devedor é citado para, em cinco dias, pagar ou garantir a dívida, com depósito, fiança bancária, seguro-garantia ou bens à penhora (arts. 8º e 9º).\n\nOs embargos, principal defesa do devedor, têm prazo de 30 dias e só são aceitos com a dívida garantida (art. 16). Questões que o juiz pode conhecer de ofício, sem produção de provas, podem ser levadas por exceção de pré-executividade (Súmula 393 do STJ).\n\nA certidão de dívida ativa também pode ser protestada em cartório (Lei 9.492/1997, art. 1º, parágrafo único).\n\nConteúdo de caráter informativo.\n\nZubiaurre & Riela Advogados Associados\nAlexandre Juliani Riela · OAB/RS 110.261\nzradvogados.com.br\n\n#direitoambiental #multaambiental #execucaofiscal #dividaativa #direitoagrario"
+}
