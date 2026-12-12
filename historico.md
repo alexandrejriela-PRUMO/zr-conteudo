@@ -11,3 +11,4 @@ As linhas marcadas "(manual)" são posts feitos antes da automação: servem só
 | 2026-11-23 | Carrossel | Código Florestal | APP e Reserva Legal não são a mesma coisa | https://www.instagram.com/p/DgFr3R7lxRo/ |
 | 2026-11-27 | Carrossel | Dúvidas frequentes e mitos | A multa ambiental prescreve, o dano não (prazos da Lei 9.873/1999) | https://www.instagram.com/p/DgQMig0Dd-_/ |
 | 2026-12-04 | Carrossel | Crimes ambientais | Crime ambiental: o que o STJ já definiu (PJ ré sozinha, omissão do gestor, competência federal, insignificância) | https://www.instagram.com/p/Dgh6F4XDfCF/ |
+| 2026-12-11 | Carrossel | Autos de infração e defesa administrativa | Multa ambiental não paga: execução fiscal (dívida ativa, CDA, 5 dias para pagar ou garantir, embargos e exceção de pré-executividade, protesto) | https://www.instagram.com/p/Dg1B-drjBny/ |
