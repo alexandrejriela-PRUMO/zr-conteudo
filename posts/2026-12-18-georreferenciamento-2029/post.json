@@ -1,0 +1,51 @@
+{
+  "pilar": "Direito agrário",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Direito agrário",
+      "titulo": "Georreferenciamento: nem tudo espera 2029",
+      "destaque": ["2029"],
+      "sub": "O prazo foi adiado para imóveis rurais de todos os tamanhos, mas nem toda exigência ficou para depois."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "O que é georreferenciar",
+      "destaque": ["georreferenciar"],
+      "texto": "É descrever o imóvel rural pelas coordenadas exatas dos pontos que formam seus limites. O trabalho é feito por profissional habilitado, com Anotação de Responsabilidade Técnica (ART).",
+      "fonte": "Lei 6.015/1973, art. 176, § 3º"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Uma só data para todos",
+      "destaque": ["todos"],
+      "texto": "Antes, o prazo variava com o tamanho da área. Agora, a exigência para desmembrar, parcelar, unificar ou transferir imóvel rural começa em 21 de outubro de 2029, sem distinção de tamanho.",
+      "fonte": "Decreto 4.449/2002, art. 10, com redação do Decreto 12.689/2025"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "O que já é exigido hoje",
+      "destaque": ["já", "exigido"],
+      "texto": "Nas ações judiciais sobre imóvel rural, como a usucapião, a exigência já vale para qualquer área. E o cartório pode pedir, antes de uma transferência, a correção da matrícula com descrição imprecisa.",
+      "fonte": "Decreto 5.570/2005, art. 2º, I; Provimento CNJ 195/2025"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Certificação não é escritura",
+      "destaque": ["não"],
+      "texto": "O Incra certifica que o perímetro do imóvel não se sobrepõe a outro do seu cadastro. Essa certificação não reconhece quem é o dono nem garante que os limites estejam exatos.",
+      "fonte": "Decreto 4.449/2002, art. 9º, §§ 1º e 2º"
+    },
+    {
+      "tipo": "assinatura",
+      "titulo": "Conteúdo informativo",
+      "texto": "Cada caso tem particularidades que dependem de análise própria. Acompanhe as próximas publicações."
+    }
+  ],
+  "legenda": "Georreferenciamento: nem tudo espera 2029.\n\nGeorreferenciar é descrever o imóvel rural pelas coordenadas exatas dos seus limites (Lei 6.015/1973, art. 176, § 3º).\n\nPela regra atual, a exigência para desmembrar, parcelar, unificar ou transferir imóvel rural começa em 21 de outubro de 2029, para áreas de qualquer tamanho (Decreto 12.689/2025).\n\nMas há o que já vale hoje. Em ações judiciais, como a usucapião, a exigência é imediata (Decreto 5.570/2005, art. 2º; STJ, REsp 1.123.850/RS). E os registradores entendem que o decreto adiou a certificação do Incra, não o georreferenciamento de quem desmembra ou unifica áreas (Nota Técnica IRIB 3/2025).\n\nA certificação também não prova a propriedade: atesta só que o perímetro não se sobrepõe a outro já cadastrado (Decreto 4.449/2002, art. 9º).\n\nConteúdo de caráter informativo.\n\nZubiaurre & Riela Advogados Associados\nAlexandre Juliani Riela · OAB/RS 110.261\nzradvogados.com.br\n\n#direitoagrario #georreferenciamento #imovelrural #registrodeimoveis #incra"
+}
