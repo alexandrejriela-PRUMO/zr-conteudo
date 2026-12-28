@@ -1,0 +1,62 @@
+{
+  "pilar": "Licenciamento e a Lei Geral do Licenciamento",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Licenciamento ambiental",
+      "titulo": "Licença por adesão:\nentenda como funciona",
+      "destaque": [
+        "adesão"
+      ],
+      "sub": "Prevista na Lei Geral do Licenciamento, a LAC tem regras próprias e está em discussão no STF.",
+      "tamanho": 90
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "O que é a LAC",
+      "destaque": [
+        "LAC"
+      ],
+      "texto": "A Licença por Adesão e Compromisso é concedida a partir de uma declaração do empreendedor, que adere e se compromete com requisitos definidos antes pelo órgão ambiental.",
+      "fonte": "Lei 15.190/2025, art. 3º, XXVII"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Quando ela é possível",
+      "destaque": [
+        "possível"
+      ],
+      "texto": "Só para atividade de pequeno ou médio porte e baixo ou médio potencial poluidor, com impactos e medidas de controle já conhecidos. A lista das atividades sai de ato do ente competente.",
+      "fonte": "Lei 15.190/2025, art. 22, I, II e § 1º"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Conferência por amostragem",
+      "destaque": [
+        "amostragem"
+      ],
+      "texto": "O órgão pode conferir as informações e faz vistorias anuais, ambas por amostragem. Informação falsa ou omissão relevante pode levar à suspensão ou ao cancelamento da licença.",
+      "fonte": "Lei 15.190/2025, arts. 16, I, e 22, §§ 3º e 4º"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Em discussão no STF",
+      "destaque": [
+        "STF"
+      ],
+      "texto": "A LAC é o principal ponto das ações que questionam a lei no Supremo, ainda sem data de julgamento. Enquanto isso, a lei segue em vigor, desde 4 de fevereiro de 2026.",
+      "fonte": "Lei 15.190/2025, art. 67"
+    },
+    {
+      "tipo": "assinatura",
+      "titulo": "Conteúdo informativo",
+      "texto": "Cada caso tem particularidades que dependem de análise própria. Acompanhe as próximas publicações."
+    }
+  ],
+  "legenda": "Licença por adesão: entenda como funciona.\n\nA Lei Geral do Licenciamento (Lei 15.190/2025) criou a Licença por Adesão e Compromisso, a LAC. Ela é concedida a partir de uma declaração do empreendedor, que adere a requisitos definidos antes pelo órgão ambiental (art. 3º, XXVII).\n\nSó cabe para atividade de pequeno ou médio porte e baixo ou médio potencial poluidor, com impactos e medidas de controle já conhecidos, e que esteja na lista do ente competente (art. 22).\n\nO órgão pode conferir as informações por amostragem e faz vistorias anuais, também por amostragem (art. 22, §§ 3º e 4º). Informação falsa ou omissão relevante pode levar à suspensão ou ao cancelamento da licença (art. 16, I).\n\nA lei está em vigor desde 4 de fevereiro de 2026 (art. 67). A LAC é o principal ponto das ações que questionam a lei no STF, ainda sem data de julgamento.\n\nConteúdo de caráter informativo.\n\nZubiaurre & Riela Advogados Associados\nAlexandre Juliani Riela · OAB/RS 110.261\nzradvogados.com.br\n\n#licenciamentoambiental #direitoambiental #leigeraldolicenciamento #meioambiente #stf"
+}
